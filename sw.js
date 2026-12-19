@@ -1,7 +1,7 @@
 // Cache offline: dopo la prima apertura il gioco funziona senza internet.
 // Ad ogni nuova versione del gioco cambia il numero qui sotto (v1 -> v2 ...).
-const CACHE = 'silly-soldiers-v10';
-const FILES = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png'];
+const CACHE = 'kill-all-v24';
+const FILES = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png', './icons/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));

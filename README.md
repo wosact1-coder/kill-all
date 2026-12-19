@@ -1,6 +1,8 @@
-# Silly Soldiers Run
+# Kill All
 
 Sparatutto verticale per smartphone, in HTML5. Gratis e offline dopo la prima apertura.
+
+Link: https://wosact1-coder.github.io/kill-all/
 
 - Partita a traguardo: 3 mondi (4 ondate + boss) e boss finale, circa 8-10 minuti
 - Modalità infinita attivabile dalla schermata di scelta del soldato
@@ -11,7 +13,7 @@ Sparatutto verticale per smartphone, in HTML5. Gratis e offline dopo la prima ap
 1. Carica tutti i file di questa cartella nella radice del repository (anche `.nojekyll` e la cartella `icons`).
 2. Su GitHub apri **Settings → Pages**.
 3. In **Build and deployment** scegli **Source: Deploy from a branch**, poi **Branch: main** e cartella **/(root)**, e premi **Save**.
-4. Dopo 1-2 minuti il gioco è online su `https://TUO-UTENTE.github.io/kill-all/`.
+4. Dopo 1-2 minuti il gioco è online su `https://wosact1-coder.github.io/kill-all/`.
 
 ## Installarlo sul telefono (Android)
 
